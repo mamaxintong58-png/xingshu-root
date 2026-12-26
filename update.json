@@ -1,7 +1,7 @@
 {
-  "版本代码": 41,
-  "版本名称": "3.3.37",
-  "downloadUrl": "https://github.com/mamaxintong58-png/xingshu-root/releases/download/3.3.37/xingshu-v3.3.37.apk",
+  "versionCode": 42,
+  "versionName": "3.3.38",
+  "downloadUrl": "https://github.com/mamaxintong58-png/xingshu-root/releases/download/3.3.38/xingshu-v3.3.38.apk",
   "sha256": "",
-  "更改日志": "测试更新通道"
+  "changelog": "1. 新增 Qt Shark / LSPrivilege / Baka Timer 引擎\n2. 更新检查增加 jsDelivr / ghproxy 镜像回退\n3. 修复联网权限与承诺弹窗触摸拦截"
 }
