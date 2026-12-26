@@ -1,7 +1,7 @@
 {
-  "versionCode": 46,
-  "versionName": "3.3.42",
-  "downloadUrl": "https://github.com/mamaxintong58-png/xingshu-root/releases/download/3.3.42/xingshu-v3.3.42.apk",
-  "sha256": "08d1a7078df89ec29f3da20e943ab3a34d72b6129bbbbae9d9f53e733dea56eb",
-  "changelog": "1. 内置本地大模型 Qwen3-0.6B（Q4_K_M，约 397MB）+ llama.cpp Android 运行时，助手页离线推理，喂入星枢临时 Root 全部知识\n2. 配置生成器按 boot.img 实际内核版本自动切换：5.10/5.15 → CVE-2026-99491 偏移生成器，6.x → CVE-2026-97935 生成器\n3. 智能路由升级：优先选择已就绪的候选引擎，切换弹窗标注推荐引擎\n4. 提权页新增界面风格快速切换（自动 / Miuix / Material）\n5. 知识库扩充到 47 条，新增本地 AI、生成器自动切换、界面切换、智能路由等条目"
+  "versionCode": 47,
+  "versionName": "3.3.43",
+  "downloadUrl": "https://github.com/mamaxintong58-png/xingshu-root/releases/download/3.3.43/xingshu-v3.3.43.apk",
+  "sha256": "fdfad6d8586561cdd667c651c96eacd8a767ccd03702d495b4dda26afcadd783",
+  "changelog": "1. 移除本地 AI 助手与 397MB 模型，APK 降到 115MB\n2. 新增 DirtyWrap kTLS 引擎（CVE-2026-145930），一加/OPPO 6.x 优先\n3. 全 KSU 分支适配：扩展管理器列表与动态扫描，修复 OPPO K13 Turbo Pro 使用其他管理器时 UID 未获取\n4. tr89 失败自动清理重试最多 3 次，3 次后才 soft-reboot；默认仍为 8.0-fast\n5. 更新下载支持断点续传（每 4MB 落盘，Range 续传）"
 }
