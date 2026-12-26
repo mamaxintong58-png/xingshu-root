@@ -1,7 +1,7 @@
 {
-  "versionCode": 47,
-  "versionName": "3.3.43",
-  "downloadUrl": "https://github.com/mamaxintong58-png/xingshu-root/releases/download/3.3.43/xingshu-v3.3.43.apk",
-  "sha256": "fdfad6d8586561cdd667c651c96eacd8a767ccd03702d495b4dda26afcadd783",
-  "changelog": "1. 移除本地 AI 助手与 397MB 模型，APK 降到 115MB\n2. 新增 DirtyWrap kTLS 引擎（CVE-2026-145930），一加/OPPO 6.x 优先\n3. 全 KSU 分支适配：扩展管理器列表与动态扫描，修复 OPPO K13 Turbo Pro 使用其他管理器时 UID 未获取\n4. tr89 失败自动清理重试最多 3 次，3 次后才 soft-reboot；默认仍为 8.0-fast\n5. 更新下载支持断点续传（每 4MB 落盘，Range 续传）"
+  "versionCode": 48,
+  "versionName": "3.3.44",
+  "downloadUrl": "https://github.com/mamaxintong58-png/xingshu-root/releases/download/3.3.44/xingshu-v3.3.44.apk",
+  "sha256": "8d8695c29b8c4bca8330a7af8dbe8a494e1750276651e869a8a8daed0c21c471",
+  "changelog": "1. 识别提速：首帧用 Build 与缓存直接显示设备、Android 版本、管理器与漏洞引擎\n2. 分阶段增量刷新：单飞防重复扫描，所有 shell 命令加超时，管理器改用 PackageManager 快速检测，动态扫描与引擎资产结果缓存\n3. 引擎自动匹配重排：精确/厂商专属优先（vivo 5.10/5.15 → CVE-2026-99491，OPPO/一加 6.x → DirtyWrap/tr89），baka 仅限 6.6 gd489d4ad2a70，dfroot 仅精确 vermagic 兜底\n4. DFRoot 管线修复：app 进程 IpSec AES-CBC transform + app UID 执行 libdfroot.so，部署 bootstrap/ksud/dwroot.conf，修正成功判定与日志\n5. DirtyWrap 管理器模板改写、日志兜底读取，tr89 自动模式忽略旧模型标记；管理器弹窗显示全部名称\n6. 兼容旧配置：读取 QUERY_ALL_PACKAGES，开启 extractNativeLibs，classes2 内置 6.1 引擎"
 }
