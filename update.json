@@ -1,7 +1,7 @@
 {
-  "versionCode": 36,
-  "版本名称": "3.3.32",
-  "downloadUrl": "https://github.com/mamaxintong58-png/xingshu-root/releases/download/v3.3.32/星枢-UIKit-v3.3.32.apk",
+  "版本代码": 37,
+  "versionName": "3.3.33",
+  "downloadUrl": "https://github.com/mamaxintong58-png/xingshu-root/releases/download/3.3.33/xingshu-v3.3.33.apk",
   "sha256": "",
-  "更改日志": "1. 更新检查源切换为 mamaxintong58-png/xingshu-root\n2. 应用内下载并安装更新\n3. 修复品牌界面切换与偏移生成器显示范围"
+  "changelog": "1. 应用内更新\n2. 品牌界面切换优化"
 }
