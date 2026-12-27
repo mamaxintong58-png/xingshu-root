@@ -1,7 +1,7 @@
 {
-  "versionCode": 49,
-  "versionName": "3.3.45",
-  "downloadUrl": "https://github.com/mamaxintong58-png/xingshu-root/releases/download/3.3.45/xingshu-v3.3.45.apk",
-  "sha256": "9549767d332e87296de22f4b8e7da58489702ef741d1fa9280754e585cb19b00",
-  "changelog": "1. 修复安装提示与当前系统不兼容：重打包保留 resources.arsc 未压缩存储，并使用 v2 签名\n2. 安装包改为保存在 files/update 持久目录，划掉后台或重启后仍保留\n3. 下载完成记录 pending.json，安装取消或失败后下次打开直接点立即安装，不再重新下载\n4. 启动时优先恢复已下载的待安装包，没有时才联网检查新版本\n5. 增加安装结果判定，缺少安装未知应用权限时提示授权后返回再点立即安装"
+  "versionCode": 50,
+  "versionName": "3.3.46",
+  "downloadUrl": "https://github.com/mamaxintong58-png/xingshu-root/releases/download/3.3.46/xingshu-v3.3.46.apk",
+  "sha256": "c4f0c7b82709bf9612aff5061d8f0b99c08c6f39301d72cbe4ed82ea1323a770",
+  "changelog": "1. 修复 Root 管理器列表出现异常伪条目（如 !! java.lang.IllegalArgumentException: process hasn't exited）：管理器缓存与动态扫描结果现在会校验包名并丢弃非法文本\n2. Shizuku 远程进程超时/已退出异常加固：execOut 使用独立看门狗，execBg 与状态轮询兼容 Shizuku 的 IllegalArgumentException\n3. 管理器列表每次刷新以真实扫描结果为准，已卸载的管理器不再残留\n4. 自动匹配收紧：DirtyWrap 不再对 vivo/iQOO 候选；预加载 payload 严格要求 kernelVersion 非空且一致，并缓存解析结果\n5. 提权页漏洞模型一栏在 CVE-2026-99491 引擎下显示当前偏移配置文件名"
 }
