@@ -1,7 +1,7 @@
 {
-  "versionCode": 54,
-  "versionName": "3.3.50",
-  "downloadUrl": "https://github.com/mamaxintong58-png/xingshu-root/releases/download/3.3.50/xingshu-v3.3.50.apk",
-  "sha256": "1b85df72f97ab0251fe843ece76b9f8f48992d4beb34ec06240fc14a83ab78cb",
-  "changelog": "修复 CVE-2026-99490 harness 按内核家族选择（6.6.127→7936 / 6.1.172→7880 / 其余→7856）、6.1.172 使用 ko_patch-6.1。祝大家跨年快乐"
+  "versionCode": 55,
+  "versionName": "3.3.51",
+  "downloadUrl": "https://github.com/mamaxintong58-png/xingshu-root/releases/download/3.3.51/xingshu-v3.3.51.apk",
+  "sha256": "8022581baab18db45d707d7d47ba989907345dc4c7657a3342b8a19ca9c84899",
+  "changelog": "修复 DirtyWrap pkill 自杀 EPIPE、OTA 改为 HTTP Range 按需下载、5.10/5.15 偏移生成开放所有品牌、下载多线程分片加速。祝大家跨年快乐"
 }
