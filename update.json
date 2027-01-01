@@ -1,7 +1,7 @@
 {
-  "versionCode": 56,
-  "versionName": "3.3.52",
-  "downloadUrl": "https://github.com/mamaxintong58-png/xingshu-root/releases/download/3.3.52/xingshu-v3.3.52.apk",
-  "sha256": "7681ea47a9a367b216b32518ba8eded4997c46512571cd2913072c9345c90ee7",
-  "changelog": "修复 OTA zip64 大包(>4GB)中央目录/条目偏移解析错误（HTTP 416）、vivo/iQOO 新增 vendor_boot 可选下载开关。祝大家跨年快乐"
+  "versionCode": 57,
+  "versionName": "3.3.53",
+  "downloadUrl": "https://github.com/mamaxintong58-png/xingshu-root/releases/download/3.3.53/xingshu-v3.3.53.apk",
+  "sha256": "796c1de889a41855ffc69b7086c417598d63fa9b4eb8540d608796b21c3aa4c0",
+  "changelog": "修复 6.x 内核偏移生成 kallsyms 解析、OTA xz 解压缺 commons-io、99490 生成配置自动应用且排最前并持久保留。祝大家跨年快乐"
 }
