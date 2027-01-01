@@ -1,7 +1,7 @@
 {
-  "versionCode": 52,
-  "versionName": "3.3.48",
-  "downloadUrl": "https://github.com/mamaxintong58-png/xingshu-root/releases/download/3.3.48/xingshu-v3.3.48.apk",
-  "sha256": "237d7747dd6a2d0c9a678f0147eab35026a452b9d9289074aa1b8a78648cd5a2",
-  "changelog": "修复管理器检测时有时无/超时（改为纯 PackageManager 毫秒级扫描，新增 MPDL 识别）、更新下载多镜像测速与长超时。祝大家跨年快乐"
+  "versionCode": 53,
+  "versionName": "3.3.49",
+  "downloadUrl": "https://github.com/mamaxintong58-png/xingshu-root/releases/download/3.3.49/xingshu-v3.3.49.apk",
+  "sha256": "7e179d3ffc718a55ed0fde6a68a96bc12fb662477421d29d22fa2d907f004461",
+  "changelog": "管理器检测回归纯包名白名单（移除 MPDL 误判）、补全 queries 包可见性、新增管理器诊断日志。祝大家跨年快乐"
 }
