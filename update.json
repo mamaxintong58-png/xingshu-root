@@ -2,6 +2,6 @@
   "versionCode": 51,
   "versionName": "3.3.47",
   "downloadUrl": "https://github.com/mamaxintong58-png/xingshu-root/releases/download/3.3.47/xingshu-v3.3.47.apk",
-  "sha256": "b9dc8752bce1114f09146e3ed2255acc1329337c9e0a1ce3c5032f41d8a5ddc6",
+  "sha256": "9feb75674e2de504661aee1eacdac1289fe848f15f5a6a0995f16304800e9f5d",
   "changelog": "新增 CVE-2026-99490/143204 引擎、6.1.145 载荷、boot.img 偏移生成器（99490/98260/143204）、OTA 全量包提取 boot、壁纸与深浅色切换动画。祝大家跨年快乐"
 }
