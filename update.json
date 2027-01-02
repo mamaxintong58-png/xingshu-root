@@ -1,7 +1,7 @@
 {
-  "versionCode": 57,
-  "versionName": "3.3.53",
-  "downloadUrl": "https://github.com/mamaxintong58-png/xingshu-root/releases/download/3.3.53/xingshu-v3.3.53.apk",
-  "sha256": "796c1de889a41855ffc69b7086c417598d63fa9b4eb8540d608796b21c3aa4c0",
-  "changelog": "修复 6.x 内核偏移生成 kallsyms 解析、OTA xz 解压缺 commons-io、99490 生成配置自动应用且排最前并持久保留。祝大家跨年快乐"
+  "versionCode": 60,
+  "versionName": "3.3.56",
+  "downloadUrl": "https://github.com/mamaxintong58-png/xingshu-root/releases/download/3.3.56/xingshu-v3.3.56.apk",
+  "sha256": "bec3380c1ca18b62fa69f541f7cd30fe8fc16493552c1f9b97bb3847eea11273",
+  "changelog": "修复 6.6.127 kallsyms 双布局与符号错乱同基线回退、relative_base 负数误判、偏移配置右滑删除、生成配置排最前、升级系统后内核变化自动重置引擎状态。祝大家跨年快乐"
 }
