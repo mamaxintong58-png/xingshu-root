@@ -1,7 +1,7 @@
 {
-  "versionCode": 60,
-  "versionName": "3.3.56",
-  "downloadUrl": "https://github.com/mamaxintong58-png/xingshu-root/releases/download/3.3.56/xingshu-v3.3.56.apk",
-  "sha256": "bec3380c1ca18b62fa69f541f7cd30fe8fc16493552c1f9b97bb3847eea11273",
-  "changelog": "修复 6.6.127 kallsyms 双布局与符号错乱同基线回退、relative_base 负数误判、偏移配置右滑删除、生成配置排最前、升级系统后内核变化自动重置引擎状态。祝大家跨年快乐"
+  "versionCode": 61,
+  "versionName": "3.3.57",
+  "downloadUrl": "https://github.com/mamaxintong58-png/xingshu-root/releases/download/3.3.57/xingshu-v3.3.57.apk",
+  "sha256": "b2fa83422f44cf0841e41e61beb2fe465a3a832b9e9cffdfa670822adde5e0e3",
+  "changelog": "内核未收录也能显示偏移配置卡片并导入 99490 配置、左右滑动都能删除配置。祝大家跨年快乐"
 }
